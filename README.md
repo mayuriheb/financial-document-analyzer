@@ -1,3 +1,4 @@
+
 # Financial Document Analyzer - Debug Assignment Solution
 
 ## Project Overview
@@ -151,4 +152,7 @@ financial-document-analyzer-debug/
 ├── data/                     # stored upload files
 ├── env/                      # Python venv
 └── README.md
+
+
+# Debug-Challenge
 
